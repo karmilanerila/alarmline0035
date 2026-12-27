@@ -10,4 +10,4 @@ The entry text is the whole recorded visit, which scored 90 and stayed.
 python3 main.py
 ```
 
-![make.fun](https://make.fun/badge/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4.svg)
+![make.fun](https://make.fun/badge/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4/karmilanerila/alarmline0035/rank.svg)
